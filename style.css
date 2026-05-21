@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+body{
+    background-color: #00000081;
+    font-family: "Source Serif 4", serif;
+}
+@media (max-width: 600px) {
+    .m{
+        color: red;
+        font-size: 10px;
+        position: relative;
+        top: -13px;
+    }
+    h1{
+        text-align: center;
+        font-family: "Alumni Sans", sans-serif;
+    }
+    .java{
+        color: #000000a8;
+    }
+    .downl_forJ{
+        color: rgba(255, 102, 0, 0.521);
+        text-decoration: none;
+        border: 10px rgba(138, 115, 99, 0.404);
+        border-radius: 10px;
+        background-color: rgba(138, 115, 99, 0.404);
+    }
+    .t{
+        color: rgba(255, 102, 0, 0.521);
+        text-decoration: none;
+        border: 10px rgba(138, 115, 99, 0.404);
+        border-radius: 10px;
+        background-color: rgba(138, 115, 99, 0.404);
+    }
+    
+}
+
+/*-------------------------*/
+
+@media (min-width: 1000px) {
+    .m{
+        color: red;
+        font-size: 30px;
+        position: relative;
+        top: -40px;
+    }
+    h1{
+        font-size: 80px;
+        text-align: center;
+        font-family: "Alumni Sans", sans-serif;
+    }
+    p{
+        font-size: 40px;
+    }
+    li{
+        font-size: 40px;
+    }
+    .java{
+        color: #000000a8;
+        font-size: 40px;
+    }
+    .downl_forJ{
+        color: rgba(255, 102, 0, 0.521);
+        font-size: 40px;
+        text-decoration: none;
+        border: 10px rgba(138, 115, 99, 0.404);
+        border-radius: 10px;
+        background-color: rgba(138, 115, 99, 0.404);
+    }
+    .t{
+        color: rgba(255, 102, 0, 0.521);
+        font-size: 40px;
+        text-decoration: none;
+       border: 10px rgba(138, 115, 99, 0.404);
+      border-radius: 10px;
+      background-color: rgba(138, 115, 99, 0.404);
+    }
+}
+    @media (min-width: 1500px) {
+        .m{
+            color: red;
+            font-size: 30px;
+            position: relative;
+            top: -60px;
+        }
+        h1{
+            font-size: 50px;
+            text-align: center;
+            font-family: "Alumni Sans", sans-serif;
+        }
+        p{
+            font-size: 25px;
+        }
+        li{
+            font-size: 25px;
+        }
+        .java{
+            color: #000000a8;
+            font-size: 25px;
+        }
+        .downl_forJ{
+            color: rgba(255, 102, 0, 0.521);
+            font-size: 25px;
+            text-decoration: none;
+            border: 10px rgba(138, 115, 99, 0.404);
+            border-radius: 10px;
+            background-color: rgba(138, 115, 99, 0.404);
+        }
+        .t{
+            color: rgba(255, 102, 0, 0.521);
+            font-size: 25px;
+            text-decoration: none;
+           border: 10px rgba(138, 115, 99, 0.404);
+          border-radius: 10px;
+          background-color: rgba(138, 115, 99, 0.404);
+        }
+}
